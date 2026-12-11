@@ -29,23 +29,8 @@ function Profile() {
           </ol>
         </section>
 
-        <section className="profile__awards">
-          <h2 className="profile__h2">Selected awards</h2>
-          <ol className="awards">
-            {AWARDS.map((a, i) => (
-              <li key={i} className="awards__row">
-                <div className="awards__content">
-                  <span className="awards__title">{a.title}</span>
-                  <span className="awards__year">{a.year}</span>
-                </div>
-                <div className="awards__content">
-                  <span className="awards__cat">{a.category}</span>
-                  <span className="awards__project">{a.project}</span>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
+        {/* "Selected awards" section hidden until real info is available.
+            Data: AWARDS in data.jsx, styles: .awards* in styles.css */}
 
         <section className="profile__contact-cta">
           <h2 className="profile__h2">Get in touch</h2>
