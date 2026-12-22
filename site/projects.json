@@ -618,6 +618,23 @@
     "galleryColumns": 2
   },
   {
+    "slug": "Festival Hviezdne noci 2018",
+    "title": "Festival Hviezdne noci 2018",
+    "category": "events",
+    "categoryLabel": "Events",
+    "year": 2018,
+    "client": "Hviezdne noci",
+    "authors": "Hviezdne noci Team",
+    "ratio": "1/1",
+    "placeholder": "festival hviezdne noci 2018",
+    "description": "",
+    "role": "Graphic Design, Production, Dramaturgy",
+    "duration": "2018",
+    "gallery": [],
+    "youtube": null,
+    "soundcloud": null
+  },
+  {
     "slug": "O2 - Rozumiete bublinkám",
     "title": "O2 - Rozumiete bublinkám?",
     "category": "ads",
