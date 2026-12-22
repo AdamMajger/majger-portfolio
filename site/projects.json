@@ -49,7 +49,47 @@
     "description": "City Fiesta – The Closing Weekend of Trenčín 2026 connected the squares, Fiesta Bridge, clubs, and galleries. Days were spent exploring, creating, and meeting people. After dark, concerts filled the city with music and light installations illuminated its spaces.",
     "role": "Art Direction, Graphic Design",
     "duration": "2026",
-    "gallery": [],
+    "gallery": [
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/formaty.webp?v=7470e24f",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-insta-v01a.webp?v=ed59767c",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-insta-v01c.webp?v=bd5c1437",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-insta-v01d.webp?v=25295349",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/925271805_1842779721181006_8974174934231145587_n.webp?v=51277b88",
+        "ratio": "4/3"
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/927548327_1843951301063848_134963907752903367_n.webp?v=ed4e67bf",
+        "ratio": "1024/683"
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/929675834_1841445644647747_1424517981739709597_n.webp?v=8ef7ae49",
+        "ratio": "1024/683"
+      }
+    ],
     "youtube": null,
     "soundcloud": null,
     "image": "work/design/FIESTA MESTA/4-5 Zaverecny.mp4?v=db0680b7"

@@ -7,7 +7,36 @@
   "description": "City Fiesta – The Closing Weekend of Trenčín 2026 connected the squares, Fiesta Bridge, clubs, and galleries. Days were spent exploring, creating, and meeting people. After dark, concerts filled the city with music and light installations illuminated its spaces.",
   "role": "Art Direction, Graphic Design",
   "duration": "2026",
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "formaty.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-insta-v01a.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-insta-v01c.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-insta-v01d.jpg",
+      "label": ""
+    },
+    {
+      "file": "925271805_1842779721181006_8974174934231145587_n.jpg",
+      "label": ""
+    },
+    {
+      "file": "927548327_1843951301063848_134963907752903367_n.jpg",
+      "label": ""
+    },
+    {
+      "file": "929675834_1841445644647747_1424517981739709597_n.jpg",
+      "label": ""
+    }
+  ],
   "youtube": null,
   "soundcloud": null,
   "authors": "Trenčín 2026 Team, Jozef Glaba (Illustrations), Lucia Troppova (Motion Graphics)",
