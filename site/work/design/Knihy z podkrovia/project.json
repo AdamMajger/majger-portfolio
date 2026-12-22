@@ -7,7 +7,21 @@
   "description": "",
   "role": "Graphic Design",
   "duration": "2026",
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "mockup-square-v01b.jpg",
+      "label": ""
+    },
+    {
+      "file": "mockup-square-v01c.jpg",
+      "label": ""
+    },
+    {
+      "file": "mockup-square-v01d.jpg",
+      "label": ""
+    }
+  ],
   "youtube": null,
-  "soundcloud": null
+  "soundcloud": null,
+  "thumbnail": "thumbnail.jpg"
 }
