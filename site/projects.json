@@ -176,9 +176,31 @@
     "description": "",
     "role": "Graphic Design",
     "duration": "2026",
-    "gallery": [],
+    "gallery": [
+      {
+        "label": "",
+        "image": "work/design/Knihy z podkrovia/behance-v01a.jpg?v=7c0f68fc",
+        "ratio": "16/9"
+      },
+      {
+        "label": "",
+        "image": "work/design/Knihy z podkrovia/behance-v01b.jpg?v=2496ad7a",
+        "ratio": "16/9"
+      },
+      {
+        "label": "",
+        "image": "work/design/Knihy z podkrovia/behance-v01c.jpg?v=823e6724",
+        "ratio": "16/9"
+      },
+      {
+        "label": "",
+        "image": "work/design/Knihy z podkrovia/behance-v01d.jpg?v=d0026bb7",
+        "ratio": "16/9"
+      }
+    ],
     "youtube": null,
-    "soundcloud": null
+    "soundcloud": null,
+    "image": "work/design/Knihy z podkrovia/thumbnail.jpg?v=143c51f9"
   },
   {
     "slug": "Festival Hviezdne noci 2025",

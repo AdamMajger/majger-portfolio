@@ -7,7 +7,25 @@
   "description": "",
   "role": "Graphic Design",
   "duration": "2026",
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "behance-v01a.jpg",
+      "label": ""
+    },
+    {
+      "file": "behance-v01b.jpg",
+      "label": ""
+    },
+    {
+      "file": "behance-v01c.jpg",
+      "label": ""
+    },
+    {
+      "file": "behance-v01d.jpg",
+      "label": ""
+    }
+  ],
   "youtube": null,
-  "soundcloud": null
+  "soundcloud": null,
+  "thumbnail": "thumbnail.jpg"
 }
