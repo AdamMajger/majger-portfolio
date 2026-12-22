@@ -43,15 +43,69 @@
     "categoryLabel": "Design",
     "year": 2026,
     "client": "Trenčín 2026",
-    "authors": "Trenčín 2026 Team, Jozef Gľaba (Illustrations), Lucia Troppova (Motion Graphics)",
-    "ratio": "1/1",
+    "authors": "Trenčín 2026 Team, Jozef Glaba (Illustrations), Lucia Troppova (Motion Graphics)",
+    "ratio": "4/5",
     "placeholder": "fiesta mesta",
     "description": "City Fiesta – The Closing Weekend of Trenčín 2026 connected the squares, Fiesta Bridge, clubs, and galleries. Days were spent exploring, creating, and meeting people. After dark, concerts filled the city with music and light installations illuminated its spaces.",
     "role": "Art Direction, Graphic Design",
     "duration": "2026",
-    "gallery": [],
+    "gallery": [
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-4x5-v04.jpg?v=4753ec0b",
+        "ratio": "2255/2812",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-4x5-v05-01.jpg?v=53333b5e",
+        "ratio": "2255/2812",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-4x5-v06-04.jpg?v=407c18bb",
+        "ratio": "2255/2812",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-4x5-v08-03.jpg?v=68b2f5e6",
+        "ratio": "2255/2812",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-4x5-v11-01.jpg?v=b6e5ad94",
+        "ratio": "2255/2812",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-insta-v01c.jpg?v=308db857",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/post-insta-v01d.jpg?v=9801a8af",
+        "ratio": "4/5",
+        "portrait": true
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/925271805_1842779721181006_8974174934231145587_n.jpg?v=c6e8f8dc",
+        "ratio": "4/3"
+      },
+      {
+        "label": "",
+        "image": "work/design/FIESTA MESTA/927548327_1843951301063848_134963907752903367_n.jpg?v=8036724f",
+        "ratio": "1024/683"
+      }
+    ],
     "youtube": null,
-    "soundcloud": null
+    "soundcloud": null,
+    "image": "work/design/FIESTA MESTA/4-5 Zaverecny.mp4?v=db0680b7"
   },
   {
     "slug": "garaz",

@@ -2,13 +2,51 @@
   "title": "FIESTA MESTA",
   "year": 2026,
   "client": "Trenčín 2026",
-  "ratio": "1/1",
+  "ratio": "4/5",
   "placeholder": "fiesta mesta",
   "description": "City Fiesta – The Closing Weekend of Trenčín 2026 connected the squares, Fiesta Bridge, clubs, and galleries. Days were spent exploring, creating, and meeting people. After dark, concerts filled the city with music and light installations illuminated its spaces.",
   "role": "Art Direction, Graphic Design",
   "duration": "2026",
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "post-4x5-v04.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-4x5-v05-01.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-4x5-v06-04.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-4x5-v08-03.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-4x5-v11-01.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-insta-v01c.jpg",
+      "label": ""
+    },
+    {
+      "file": "post-insta-v01d.jpg",
+      "label": ""
+    },
+    {
+      "file": "925271805_1842779721181006_8974174934231145587_n.jpg",
+      "label": ""
+    },
+    {
+      "file": "927548327_1843951301063848_134963907752903367_n.jpg",
+      "label": ""
+    }
+  ],
   "youtube": null,
   "soundcloud": null,
-  "authors": "Trenčín 2026 Team, Jozef Gľaba (Illustrations), Lucia Troppova (Motion Graphics)"
+  "authors": "Trenčín 2026 Team, Jozef Glaba (Illustrations), Lucia Troppova (Motion Graphics)",
+  "thumbnail": "4-5 Zaverecny.mp4"
 }
