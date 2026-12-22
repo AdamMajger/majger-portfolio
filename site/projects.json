@@ -37,6 +37,23 @@
     "image": "work/design/Európske kultúrne leto/thumbnail.webp?v=136c18b5"
   },
   {
+    "slug": "FIESTA MESTA",
+    "title": "FIESTA MESTA",
+    "category": "design",
+    "categoryLabel": "Design",
+    "year": 2026,
+    "client": "",
+    "authors": "Majger",
+    "ratio": "1/1",
+    "placeholder": "fiesta mesta",
+    "description": "",
+    "role": "",
+    "duration": "2026",
+    "gallery": [],
+    "youtube": null,
+    "soundcloud": null
+  },
+  {
     "slug": "garaz",
     "title": "Garáž",
     "category": "design",
