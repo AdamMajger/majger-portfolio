@@ -52,6 +52,11 @@
     "gallery": [
       {
         "label": "",
+        "image": "work/design/FIESTA MESTA/Billboard_Mockup_2.webp?v=3afbe58e",
+        "ratio": "16/9"
+      },
+      {
+        "label": "",
         "image": "work/design/FIESTA MESTA/formaty.webp?v=7470e24f",
         "ratio": "4/5",
         "portrait": true
