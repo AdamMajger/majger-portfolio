@@ -625,14 +625,71 @@
     "year": 2018,
     "client": "Hviezdne noci",
     "authors": "Hviezdne noci Team",
-    "ratio": "1/1",
+    "ratio": "3/2",
     "placeholder": "festival hviezdne noci 2018",
     "description": "",
     "role": "Graphic Design, Production, Dramaturgy",
     "duration": "2018",
-    "gallery": [],
+    "gallery": [
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0001_287.jpg?v=7702d107",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0002_280.jpg?v=da15b95e",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0003_201.jpg?v=7c9a9f75",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0004_192.jpg?v=b1366baf",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0005_178.jpg?v=44ebc1bf",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0006_162.jpg?v=c40da060",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0007_118.jpg?v=baece097",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0008_089.jpg?v=474774dc",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0009_069.jpg?v=52a577e2",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0010_048.jpg?v=812ad1ad",
+        "ratio": "80/53"
+      },
+      {
+        "label": "",
+        "image": "work/events/Festival Hviezdne noci 2018/003.jpg_0011_Background.jpg?v=a2235d7b",
+        "ratio": "80/53"
+      }
+    ],
     "youtube": null,
-    "soundcloud": null
+    "soundcloud": null,
+    "image": "work/events/Festival Hviezdne noci 2018/thumbnail.jpg?v=6d3c6106"
   },
   {
     "slug": "O2 - Rozumiete bublinkám",

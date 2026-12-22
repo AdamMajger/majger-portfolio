@@ -3,12 +3,58 @@
   "year": 2018,
   "client": "Hviezdne noci",
   "authors": "Hviezdne noci Team",
-  "ratio": "1/1",
+  "ratio": "3/2",
   "placeholder": "festival hviezdne noci 2018",
   "description": "",
   "role": "Graphic Design, Production, Dramaturgy",
   "duration": "2018",
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "003.jpg_0001_287.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0002_280.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0003_201.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0004_192.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0005_178.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0006_162.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0007_118.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0008_089.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0009_069.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0010_048.jpg",
+      "label": ""
+    },
+    {
+      "file": "003.jpg_0011_Background.jpg",
+      "label": ""
+    }
+  ],
   "youtube": null,
-  "soundcloud": null
+  "soundcloud": null,
+  "thumbnail": "thumbnail.jpg"
 }
