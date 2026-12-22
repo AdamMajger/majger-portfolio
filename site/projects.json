@@ -203,6 +203,24 @@
     "image": "work/design/Knihy z podkrovia/thumbnail.jpg?v=143c51f9"
   },
   {
+    "slug": "The Glasses - Čert",
+    "title": "The Glasses — Čert",
+    "category": "music",
+    "categoryLabel": "Music",
+    "year": 2026,
+    "client": "",
+    "authors": "Pavol Čižmár, Adam Majger",
+    "ratio": "16/9",
+    "placeholder": "čert",
+    "description": "",
+    "role": "Composer, Singer",
+    "duration": "2026",
+    "gallery": [],
+    "youtube": null,
+    "soundcloud": null,
+    "youtubeThumbId": "bNC2213rWh4"
+  },
+  {
     "slug": "Festival Hviezdne noci 2025",
     "title": "Festival Hviezdne noci 2025 (Design)",
     "category": "design",
